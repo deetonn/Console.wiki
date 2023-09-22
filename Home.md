@@ -6,3 +6,4 @@ This wiki covers all of the below topics
 
 * [Command Information](https://github.com/deetonn/Console/wiki/Commands)
 * [Custom Command Guidelines](https://github.com/deetonn/Console/wiki/Custom-Command-Guidelines)
+* [Plugins](https://github.com/deetonn/Console/wiki/Plugins)
