@@ -5,3 +5,4 @@ Thanks for using Console, you must be enjoying it if you want to learn all the d
 This wiki covers all of the below topics
 
 * [Command Information](https://github.com/deetonn/Console/wiki/Commands)
+* [Custom Command Guidelines](https://github.com/deetonn/Console/wiki/Custom-Command-Guidelines)
