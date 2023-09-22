@@ -37,7 +37,7 @@ An example of this is when using inline environment variables. When you use an e
 ```cs
 user@root$ echo {00}
 
-ERROR: environment variable `{varName}` does not exist.
+ERROR: environment variable `00` does not exist.
 Therefore it cannot be inserted inline.
 ```
 
