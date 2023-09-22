@@ -74,8 +74,8 @@ We need to implement these functions, lets do it now as bare bones as possible.
 
     public bool OnSettingChange(IConsole terminal, ISettings settings, string settingName, object? newValue) {}
 ```
-#### Only implementing what needs to be
-For our plugin, we will be doing configuration based stuff, so we don't need to do anything in any other functions. We will need to return true in `OnUserInput` and `OnSettingChange` to make sure it compiles. Note that returning true allows the input to go through and other plugins to have their say.
+#### implementing what needs to be
+We will need to return true in `OnUserInput` and `OnSettingChange` to make sure it compiles. Note that returning true allows the input to go through and other plugins to have their say.
 
 ```cs
 public bool OnUserInput(IConsole console, string input) { return true; }
