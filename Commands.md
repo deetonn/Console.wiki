@@ -299,5 +299,53 @@ This command will output whatever you put in the arguments. This can include env
 The input can also contain markup, which will show colours and styles. This uses [this](https://spectreconsole.net/markup) library for this. Learn the format there.
 
 Examples:
-* echo [italic red]Hello, World![/]
+* `echo [italic red]Hello, World![/]`
+***
+## quit
+This command simply exits the program. 
+***
+## run
+This command will execute an executable file with specified arguments.
+This command will not attempt to open files using different applications, just
+executable files. (so ending with .exe (windows), or no extension (gnu))
+
+Example:
+* `run /bin/ls -l`
+* `run C:\Users\user\Documents\myapp.exe`
+***
+## set
+This command will set an environment variable.
+
+Examples:
+* set PATH {PATH};C:\Users\project\bin
+***
+## tasklist
+This command will display a list of all running processes on this machine and their
+process ID.
+
+This command does not take any arguments.
+***
+# Web related commands
+## pkg-install
+This command will attempt to install a known package.
+
+USAGE: pkg-install <package-name>
+* <package-name> - The name of the package to install. Use `pkg-list` for a list of packages.
+
+NOTE: **This command requires an internet connection to download the package. It also
+      does connect to a remote address to download the installer for specified applications.
+      If you plan on using this, but feel like it may be risky, all download links
+      are available in the source code of this application. They are also displayed
+      when you run the pkg-list command.**
+***
+## pkg-list
+This command will list all available packages to install.
+
+It will also show the description of the package, and where it is downloaded from.
+
+The packages are displayed like this:
+* `Name` -- `DownloadLink`
+
+Use the pkg-install command to install a package from this list.
+Feel free to check the download links before installing a package.
 ***
