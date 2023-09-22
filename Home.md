@@ -4,8 +4,4 @@ Thanks for using Console, you must be enjoying it if you want to learn all the d
 
 This wiki covers all of the below topics
 
-* All commands and their functionality.
-* Inline environment variables
-* How environment variables work in *Console*
-* How arguments are handled in *Console*
-* And more!
+* [Command Information](https://github.com/deetonn/Console/wiki/Commands)
