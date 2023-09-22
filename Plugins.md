@@ -121,4 +121,4 @@ If you then wished to load this command, add the following code to your `OnLoade
 terminal.Commands.LoadCustomCommand(new AboutCommand());
 ```
 
-That'd do it! For more information on creating custom commands, see [here](nowhere)
+That'd do it! For more information on creating custom commands, see [here](https://github.com/deetonn/Console/wiki/Custom-Command-Guidelines)
