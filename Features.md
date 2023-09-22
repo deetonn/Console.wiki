@@ -16,7 +16,7 @@ Whatever is inside the braces will be converted into its corresponding value for
 
 Most people are used to the syntax of `$ENV_VARIABLE`. Console switches it up by using `{ENV_VARIABLE}`. The standard way of doing this is fine, it's just that it always ticked me off that it isn't fully captured. I feel like `{NAME}` is very clear in what is going to be some other data.
 
-For example, this is specifically powerful when using alias commands. Let's say there's a plugin loaded and when you run its command `path` this path stores something inside of the `_` environment variable. (confused? see [this]()). You can alias with this nice and simple syntax:
+For example, this is specifically powerful when using alias commands. Let's say there's a plugin loaded and when you run its command `path` this path stores something inside of the `_` environment variable. (confused? see [this](https://github.com/deetonn/Console/wiki/Features#special-environment-variables)). You can alias with this nice and simple syntax:
 
 ```
 alias cdpath="path && cd {$}"
