@@ -60,3 +60,23 @@ For the previous output storage, this is useful when a command actually returns 
 find_plugin SomePlugin // this command stores the plugins uuid inside of the "$" variable.
 unload_plugin {$} // This would use that value to remove it.
 ```
+
+## Inline text formatting
+
+You can do custom text formatting from the commandline. This is done with the following syntax.
+```
+{:<content>:<specifier>}
+```
+
+This looks similar to an inline environment variable, which it is! The different here is the content surrounded in colons. This signals Console that you want to format some text.
+
+The only specifier right now is the `x` specifier, which will repeat the contents. See it as something like `content` *xN*
+
+An example of this:
+```cs
+cd {:../:x5}
+// This format gets baked into the input as "../../../../../", it is repeated 5 times because you specifier after the `x`.
+// Now the directory will be 5 directory's back.
+```
+
+You must specify a number to repeat by.
