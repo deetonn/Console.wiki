@@ -275,16 +275,10 @@ Usage:
 
 Options:
 * --all: If this flag is present, all commands will be displayed, including ones loaded from PATH.
-* --contains=<value>: If this is present, the command will only output commands whos name include <value>. This check is case sensitive.
+* --contains=<value>: If this is present, the command will only output commands where the name includes <value>. This check is case sensitive.
 ***
-## lastranat
-This command will display the last time a command was ran.
-
-The syntax is as follows:
-    lastranat <command-name>
-
-This relies on the command calling `base.Run(args, parent)` in the `Run` method.
-Some commands loaded by plugins may not support this, and a garbage time may be displayed.
+## lastranat (**DEPRECATED**)
+This command was removed on 30/09/2023
 ***
 ## docs
 This command will display these documentation snippets inside of the terminal.
