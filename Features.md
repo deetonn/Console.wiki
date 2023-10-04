@@ -68,7 +68,7 @@ You can do custom text formatting from the commandline. This is done with the fo
 {:<content>:<specifier>}
 ```
 
-This looks similar to an inline environment variable, which it is! The different here is the content surrounded in colons. This signals Console that you want to format some text.
+This looks similar to an inline environment variable, which it is! The difference here is the content surrounded in colons. This signals Console that you want to format some text.
 
 The only specifier right now is the `x` specifier, which will repeat the contents. See it as something like `content` *xN*
 
@@ -80,3 +80,7 @@ cd {:../:x5}
 ```
 
 You must specify a number to repeat by.
+
+#### Other specifiers
+* `strip` - removes all whitespace from the input
+* `trim`  - removes all trailing and leading whitespace from the input.
