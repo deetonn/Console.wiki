@@ -12,8 +12,8 @@ This command is used to edit the configuration programatically.
 You can also do this by accessing the config file. (see section "details")
 
 This commands syntax is as follows:
-*  <option-name>: The name of the option to edit. (Required, if you cannot find the names, use the `optview` command.)
-*  <value>: The value to assign to said setting. (Required)
+*  option-name: The name of the option to edit. (Required, if you cannot find the names, use the `optview` command.)
+*  value: The value to assign to said setting. (Required)
 *    [--create]: If present, this will create a new option. (Optional)
 
 Example usages:
@@ -56,7 +56,7 @@ This command will delete the configuration file and re-new it with its defaults.
 This command will remove a configuration option from the configuration.
 
 The syntax is as follows:
-*    optrm <option-name>
+*    optrm option-name
 
 If the option does not exist, the command will display a message notifying you of that
 and return a non-zero exit code.
@@ -69,7 +69,7 @@ Otherwise, the option will be removed and the command will return a zero exit co
 This command will unload a plugin with a specified ID.
 
 The commands syntax is as follows:
-  unload_plugin <plugin_id>
+  unload_plugin plugin_id
 
 To find a plugin ID, you must use the `list_plugins` command. When a plugin is loaded,
 it is assigned an entirely random and unique identifier. This is used to identify the plugin
